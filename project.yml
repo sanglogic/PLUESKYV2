@@ -1,0 +1,19 @@
+name: PLUESKYV2
+options:
+  bundleIdPrefix: com.ngotansang
+targets:
+  PLUESKYV2:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: Sources/PLUESKYV2App.swift
+      - path: Sources/config.cs
+        buildPhase: resources
+    settings:
+      base:
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_CFBundleDisplayName: PLUESKYV2
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.ngotansang.plueskyv2
